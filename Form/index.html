@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        #container_regi{
+            display: none;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div id="container_login">
+        Email: <input type="email" id="email"> <br> <br>
+        Password: <input type="password" id="pass"> <br> <br>
+        <button id="login">Submit</button>
+        <button id="acc">You don't have an account?</button>
+    </div>
+
+    <div id="container_regi">
+        Fname: <input type="text" id="fname"> <br> <br>
+        Lname: <input type="text" id="lname"> <br> <br>
+        Contact No: <input type="number" id="contact"> <br> <br>
+        Email: <input type="email" id="uemail"> <br> <br>
+        Password: <input type="password" id="upass"> <br> <br>
+        <button id="registration">Submit</button>
+    </div>
+    
+</body>
+
+<script src="./login.js"></script>
+</html>
